@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "playlists": [
+    {
+      "name": "Doraemon",
+      "thumbnail": "LINK_TO_DORAEMON_PICTURE_GOES_HERE",
+      "episodes": [
+        {
+          "title": "Episode 1",
+          "thumbnail": "LINK_TO_EPISODE_1_PICTURE_GOES_HERE",
+          "videoUrl": "LINK_TO_EPISODE_1_VIDEO_GOES_HERE"
+        },
+        {
+          "title": "Episode 2",
+          "thumbnail": "LINK_TO_EPISODE_2_PICTURE_GOES_HERE",
+          "videoUrl": "LINK_TO_EPISODE_2_VIDEO_GOES_HERE"
+        }
+      ]
+    },
+    {
+      "name": "Shinchan",
+      "thumbnail": "LINK_TO_SHINCHAN_PICTURE_GOES_HERE",
+      "episodes": [
+        {
+          "title": "Episode 1",
+          "thumbnail": "LINK_TO_SHINCHAN_EPISODE_1_PICTURE_GOES_HERE",
+          "videoUrl": "LINK_TO_SHINCHAN_EPISODE_1_VIDEO_GOES_HERE"
+        }
+      ]
+    }
+  ]
+}
